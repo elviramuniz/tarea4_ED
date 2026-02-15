@@ -2,7 +2,7 @@ package cuentas;
 public class Main {
 
     public static void main(String[] args) {
-        operativa_cuenta(0);
+        operativa_cuenta((float) 0);
     }
 
 	private static void operativa_cuenta(Float cantidad) {
